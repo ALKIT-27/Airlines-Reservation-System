@@ -1,0 +1,12 @@
+# Set all text files to use LF in the repository and convert to native on checkout
+* text=auto
+
+# Treat .exe as binary
+*.exe binary
+
+# Treat .cpp and .h as text
+*.cpp text
+*.h text
+
+# README and MD files as text
+*.md text

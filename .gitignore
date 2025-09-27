@@ -1,0 +1,18 @@
+# Ignore the compiled executable
+airlines.exe
+
+# Ignore runtime data files
+Flight.txt
+Flight_Temp.txt
+
+# Ignore temporary or backup files
+*.log
+*.tmp
+*.bak
+
+# Ignore editor/IDE specific folders (if using VS Code)
+.vscode/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
